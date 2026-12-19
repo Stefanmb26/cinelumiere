@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cine Lumiere · Venta de boletas</title>
+  <link rel="stylesheet" href="estilos.css">
+
+  
+
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="encabezado bg-light-primary text-light-on-primary border-b-2 border-light-primary-container">
+    <div class="contenedor-ancho encabezado-contenido">
+      <div>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary" data-design-text-token="display-lg">
+          Cine Lumiere
+        </h1>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+          Cartelera seleccionada y venta directa de boletas.
+        </p>
+      </div>
+
+      <nav class="menu" aria-label="Menú principal">
+        <a href="#seccion-agregar" class="font-label text-label-lg text-light-on-primary">Agregar película</a>
+        <a href="#seccion-formulario" class="font-label text-label-lg text-light-on-primary">Comprar boletas</a>
+        <a href="#acerca" class="font-label text-label-lg text-light-on-primary">Acerca de</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor-ancho principal flex-1">
+
+    <section id="seccion-tarjetas" class="bloque-seccion">
+      <div class="cabecera-seccion">
+        <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">
+          Cartelera en función
+        </h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Elige una película disponible y pulsa «Reservar» para pasar directo a la reserva.
+        </p>
+      </div>
+
+      <div class="campo campo-buscar">
+        <label for="buscador" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+          Buscar película por título
+        </label>
+        <input type="search" id="buscador" name="buscador" placeholder="Ej. Duna, Cinema Paradiso, Past Lives..." class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+      </div>
+
+      <p id="mensaje-tarjetas" class="font-label text-label-lg text-light-primary" aria-live="polite" data-design-text-token="label-lg">Hay 6 películas en cartelera.</p>
+
+      <div id="lista-tarjetas" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="1">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">El horizonte de Kepler</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Viernes 18 de diciembre · 9:15 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala IMAX · Estreno · Ciencia ficción</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 38</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para El horizonte de Kepler</span>
+          </button>
+        </article>
+
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="2">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">La casa del último piso</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Viernes 18 de diciembre · 10:30 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala 4 · Estreno · Terror</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 24</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para La casa del último piso</span>
+          </button>
+        </article>
+
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="3">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Los guardianes del viento</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sábado 19 de diciembre · 3:00 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala 1 · Estreno · Animación</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 62</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para Los guardianes del viento</span>
+          </button>
+        </article>
+
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="4">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Manual para perder un tren</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Sábado 19 de diciembre · 6:45 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala 2 · Estreno · Comedia</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 45</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para Manual para perder un tren</span>
+          </button>
+        </article>
+
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="5">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Código en la niebla</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Domingo 20 de diciembre · 8:30 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala 3 · Estreno · Suspenso</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 19</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para Código en la niebla</span>
+          </button>
+        </article>
+
+        <article class="tarjeta tarjeta-destacada bg-light-surface-container-lowest border-2 border-light-secondary rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full" data-id="6">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="tarjeta-etiqueta self-start bg-light-secondary text-light-on-secondary font-label text-label-sm uppercase px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-sm">Estreno destacado</span>
+            <h3 class="tarjeta-titulo font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">La ruta del sur</h3>
+            <p class="tarjeta-texto font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Lunes 21 de diciembre · 5:15 p. m.</p>
+            <p class="tarjeta-detalle font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sala 4 · Estreno · Aventura</p>
+            <p class="tarjeta-disponibles font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">Boletas disponibles: 51</p>
+          </div>
+          <button type="button" class="tarjeta-boton inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-md py-gutter-sm rounded border border-light-primary hover:bg-light-primary-container cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span data-design-text-token="label-lg">Reservar</span><span class="texto-oculto"> para La ruta del sur</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <div class="rejilla-formularios">
+
+      <section id="seccion-agregar" class="panel-formulario bg-light-surface-container-lowest border border-light-outline rounded">
+        <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">
+          Agregar una película
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Suma una nueva función a la cartelera. Se guarda en este navegador con localStorage.
+        </p>
+
+        <form id="formulario-agregar" novalidate>
+
+          <div class="campo">
+            <label for="titulo" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Título de la película
+            </label>
+            <input type="text" id="titulo" name="titulo" required maxlength="80" placeholder="Ej. El niño y la garza" class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo">
+            <label for="texto" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Fecha y horario
+            </label>
+            <input type="text" id="texto" name="texto" required maxlength="60" placeholder="Ej. Domingo 21 de diciembre · 6:30 p. m." class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo">
+            <label for="detalle" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Sala y formato
+            </label>
+            <input type="text" id="detalle" name="detalle" required maxlength="60" placeholder="Ej. Sala 2 · Subtitulada" class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo">
+            <label for="disponibles" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Boletas disponibles
+            </label>
+            <input type="number" id="disponibles" name="disponibles" min="4" max="200" value="30" required class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo campo-casilla">
+            <input type="checkbox" id="destacado" name="destacado" class="rounded border-light-outline text-light-secondary">
+            <label for="destacado" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Estreno destacado
+            </label>
+          </div>
+
+          <button type="submit" id="boton-agregar" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="boton-secundario bg-light-secondary text-light-on-secondary font-label text-label-lg rounded">
+            <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Agregar película</span>
+          </button>
+
+        </form>
+
+        <p id="mensaje-agregar" class="mensaje-estado" aria-live="polite"></p>
+      </section>
+
+      <section id="seccion-formulario" class="panel-formulario bg-light-surface-container-lowest border-2 border-light-primary rounded">
+        <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">
+          Comprar boletas
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Completa tus datos para reservar tus entradas. Simulación de taquilla: no procesa pagos reales.
+        </p>
+
+        <form id="formulario" novalidate>
+
+          <div class="campo">
+            <label for="nombre" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Nombre completo
+            </label>
+            <input type="text" id="nombre" name="nombre" required maxlength="80" placeholder="Ej. Camilo Restrepo" class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo">
+            <label for="correo" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Correo electrónico
+            </label>
+            <input type="email" id="correo" name="correo" required maxlength="100" placeholder="camilo@ejemplo.com" class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <div class="campo">
+            <label for="pelicula" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Película seleccionada
+            </label>
+            <select id="pelicula" name="pelicula" required class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+              <option value>Elige una película</option>
+              <option value="El horizonte de Kepler">El horizonte de Kepler</option>
+              <option value="La casa del último piso">La casa del último piso</option>
+              <option value="Los guardianes del viento">Los guardianes del viento</option>
+              <option value="Manual para perder un tren">Manual para perder un tren</option>
+              <option value="Código en la niebla">Código en la niebla</option>
+              <option value="La ruta del sur">La ruta del sur</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="boletas" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">
+              Cantidad de boletas (máx. 6)
+            </label>
+            <input type="number" id="boletas" name="boletas" min="1" max="6" value="1" required class="bg-light-surface-container-lowest text-light-on-surface font-body text-body-lg rounded border border-light-outline">
+          </div>
+
+          <button type="submit" id="boton-enviar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="boton-primario bg-light-primary text-light-on-primary font-label text-label-lg rounded">
+            <span class="material-symbols-outlined" aria-hidden="true">confirmation_number</span>
+            <span data-design-text-token="label-lg">Confirmar compra</span>
+          </button>
+
+        </form>
+
+        <p id="mensaje" class="mensaje-estado" aria-live="polite"></p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer id="acerca" class="pie bg-light-surface-container-low border-t border-light-outline-variant">
+    <div class="contenedor-ancho pie-contenido">
+      <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Acerca de Cine Lumière</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+        Proyecto de taquilla en HTML, CSS y JavaScript separados. Todas las funciones y horarios son ficticios.
+      </p>
+    </div>
+  </footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
