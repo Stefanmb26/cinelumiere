@@ -1,8 +1,8 @@
 ---
-name: "Cine Lumière"
+name: "Cine Lumiere"
 description: "Sistema de diseño editorial para taquilla y cartelera de cine independiente sobre papel crema, verde bosque y acento terracota."
 ---
-
+git 
 ## Overview
 
 Cine Lumière combina la calidez de una cartelera impresa en papel crema con la precisión funcional de una taquilla moderna. La interfaz está pensada para espectadores que buscan funciones disponibles, comparan horarios y compran sus boletas sin fricción, tanto en escritorio como en teléfono móvil.
