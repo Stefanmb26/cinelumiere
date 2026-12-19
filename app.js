@@ -203,7 +203,6 @@ function alEscribirBusqueda(evento) {
   }
 }
 
-
 buscador.addEventListener("input", alEscribirBusqueda);
 
 // ---------- Botones de las tarjetas ----------
